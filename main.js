@@ -1,0 +1,1 @@
+window.dispatchEvent(new CustomEvent("exturl", {detail: chrome.runtime.getURL("config.json").slice(0, -11)}));

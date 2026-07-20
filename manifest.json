@@ -1,0 +1,18 @@
+{
+	"manifest_version": 3,
+	"name": "Hacky rplacer",
+	"version": "1.0",
+	"content_scripts": [{
+		"js": ["hax.js"],
+		"matches": ["https://rplace.live/*"],
+		"run_at": "document_start",
+		"world": "MAIN"
+	}, {
+		"js": ["main.js"],
+		"matches": ["https://rplace.live/*"]
+	}],
+	"web_accessible_resources": [{
+		"resources": ["*.png", "*.gif", "config.json"],
+		"matches": ["https://rplace.live/*"]
+	}]
+}
